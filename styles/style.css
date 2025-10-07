@@ -1,0 +1,496 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: oswald, monserrat;
+    line-height: 1,6;
+    color:#2c2c2c;
+}
+
+.menu{
+    background: #2c2c2c;
+    display:flex;
+    justify-content: space-between;
+    padding: 15px;
+}
+
+.logo{
+    padding-left: 50px;
+}
+
+.lupa{
+    padding-right: 40px;
+    padding-top: 20px;
+}
+
+.principal{
+    background: url(../assets/images/background.png);
+    background-repeat: no-repeat;
+}
+
+h1{
+    color:#ffffff;
+    font-family: Oswald;
+    font-size: 120px;
+    font-weight:bolder;
+    padding-top:350px;
+    padding-left: 90px;
+}
+
+.dolor{
+    color:#ffffff;
+    font-family: Monserrat;
+    font-size: 30px;
+    padding-left: 90px;
+    padding-right: 600px;
+    font-weight: 100;
+    word-spacing: 20px;
+}
+
+.register{
+    background:#ff6309;
+    color:#ffffff;
+    font-family:Monserrat;
+    margin-left: 90px;
+    width: 300px;
+    height: 60px;
+    margin-top: 40px;
+    border-radius: 5px;
+    border: none;
+    margin-bottom: 80px;
+    font-size: 20px;
+}
+
+main{
+    background-color: #ff6309;
+}
+
+.dance{
+    color:#ffffff;
+    text-align: center;
+}
+
+.dancet{
+    font-size: 75px;
+    padding-top:90px;
+    font-family: Oswald;
+}
+
+.loremi{
+    color:#ffffff;
+    font-family: Monserrat;
+    font-size: 40px;
+    padding-left: 170px;
+    padding-right: 170px;
+    font-weight: 100;
+    padding-top: 20px;
+}
+
+.imags{
+    display: flex;
+    margin-top: 90px;
+    justify-content: space-evenly;
+    margin-left: 80px;
+    gap: 2px;
+    width: 10px;
+    padding-bottom: 100px;
+}
+
+.ame{
+    text-align: center;
+    font-weight: 100;
+}
+
+.cotinente{
+    text-align: center;
+}
+
+.asi{
+    text-align: center;
+    font-weight: 100;
+}
+
+.ausm{
+    background: #2c2c2c;
+    color:#ffffff;
+}
+
+.austra{
+    text-align: center;
+    font-weight: 100;
+}
+
+.pricing{
+    background:#2c2c2c;
+}
+
+.pric{
+    color:#ffffff;
+    text-align: center;
+}
+
+.prici{
+    font-size: 75px;
+    padding-top:90px;
+    font-family: Oswald;
+}
+
+.lormipsum{
+    color:#ffffff;
+    font-family: Monserrat;
+    font-size: 40px;
+    padding-left: 170px;
+    padding-right: 170px;
+    font-weight: 100;
+    padding-top: 20px;
+}
+
+.medalla{
+    display: flex;
+    justify-content: space-evenly;
+    margin-left: 10px;
+    margin-top: 30px;
+    margin-right: 10px;
+    gap:2px;
+}
+
+.basic{
+    background: #ff6309;
+    margin-bottom: 80px;
+    border-radius: 5px;
+}
+
+.meda{
+    margin-left:150px;
+    margin-top: 60px;
+}
+
+.basi{
+    color:#ffffff;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.loremipsum{
+    text-align: center;
+    font-family: Monserrat;
+    font-weight: 100;
+    color: #ffffff;
+    margin-top: 10px;
+    font-family: 30px;
+    word-spacing: 10px;
+}
+
+.valor{
+    background: #2c2c2c;
+    color:#ffffff;
+    margin-top: 10px;
+    width: 400px;
+    height: 50px;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+.professional{
+    background: #ff6309;
+    margin-bottom: 80px;
+    border-radius: 5px;
+}
+
+.medalli{
+    margin-left:150px;
+    margin-top: 60px;
+}
+
+.profe{
+    color:#ffffff;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.loremipsum{
+    text-align: center;
+    font-family: Monserrat;
+    font-weight: 100;
+    color: #ffffff;
+    margin-top: 10px;
+    font-family: 30px;
+    word-spacing: 10px;
+}
+
+.valo{
+    background: #2c2c2c;
+    color:#ffffff;
+    margin-top: 10px;
+    width: 400px;
+    height: 50px;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+.ultimate{
+    background: #ff6309;
+    margin-bottom: 80px;
+    border-radius: 5px;
+}
+
+.medallit{
+    margin-left:150px;
+    margin-top: 60px;
+}
+
+.ulti{
+    color:#ffffff;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.loremipsumd{
+    text-align: center;
+    font-family: Monserrat;
+    font-weight: 100;
+    color: #ffffff;
+    margin-top: 10px;
+    font-family: 30px;
+    word-spacing: 10px;
+}
+
+.val{
+    background: #2c2c2c;
+    color:#ffffff;
+    margin-top: 10px;
+    width: 400px;
+    height: 50px;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+footer{
+    background: #ff6309;
+}
+
+h4{
+    text-align: center;
+    color:#ffffff;
+    padding: 45px;
+    font-size: 20px;
+}
+
+@media (max-width: 1279px){
+    .dolor{
+        padding-right: 200px;
+    }
+
+    .imags{
+        display:block;
+        margin-left: 270px;
+    }
+
+    .ausm{
+        width: 372px;
+        margin-top: 10px;
+    }
+
+    .medalla{
+        display: block;
+    }
+
+    .meda{
+        margin-left: 130px;
+    }
+
+    .basic{
+        width: 372px;
+        margin-left: 270px;
+    }
+
+    .valor{
+        width: 362px;
+        margin: 5px;
+    }
+
+    .professional{
+        display: block;
+        width: 372px;
+        margin-left: 270px;
+    }
+    
+    .medalli{
+        margin-left: 130px;
+    }
+
+    .valo{
+        width: 362px;
+        margin: 5px;
+    }
+
+    .ultimate{
+        display: block;
+        width: 372px;
+        margin-left: 270px;
+    }
+    
+    .medallit{
+        margin-left: 130px;
+    }
+
+    .val{
+        width: 362px;
+        margin: 5px;
+    }
+
+    .pricing{
+        padding-bottom: 10px;
+    }
+
+}
+
+@media (max-width: 920px){
+    .principal{
+        background-size: cover;
+    }
+
+    .imags{
+        margin-left: 190px;
+    }
+
+    .basic{
+        margin-left: 190px;
+    }
+
+    .professional{
+        margin-left: 190px;
+    }
+
+    .ultimate{
+        margin-left: 190px;
+    }
+}
+
+@media (max-width: 768px){
+    h1{
+        font-size: 50px;
+    }
+
+    .register{
+        width: 200px;
+    }
+
+    .imags{
+        margin-left: 55px;
+    }
+
+    .basic{
+        margin-left: 55px;
+    }
+
+    .professional{
+        margin-left: 55px;
+    }
+
+    .ultimate{
+        margin-left: 55px;
+    }
+}
+
+@media (max-width: 480px){
+    .log{
+        width: 60px;
+        margin-top: 30px;
+    }
+    .lupa{
+        padding-right: 0;
+    }
+
+    .lup{
+        width: 50px;
+    }
+
+    h1{
+        font-size: 40px;
+    }
+
+    .loremi{
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .dolor{
+        padding-left: 5px;
+        padding-right: 0;
+        word-spacing: 0;
+    }
+
+    img{
+        width: 250px;
+    }
+
+    .ausm{
+        width: 250px;
+
+    }
+
+    .imags{
+        margin-left: 50px;
+    }
+
+    .lormipsum{
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .meda{
+        margin-left: 80px;
+        width: 90px;
+    }
+
+    .basic{
+        width: 250px;
+        margin-left: 50px;
+    }
+
+    .valor{
+        width: 240px;
+        margin: 5px;
+    }
+
+    .professional{
+        width: 250px;
+        margin-left: 50px;
+    }
+    
+    .medalli{
+        margin-left: 80px;
+        width: 90px;
+    }
+
+    .valo{
+        width: 240px;
+        margin: 5px;
+    }
+
+    .ultimate{
+        width: 250px;
+        margin-left: 50px;
+    }
+    
+    .medallit{
+        margin-left: 80px;
+        width: 90px;
+    }
+
+    .val{
+        width: 240px;
+        margin: 5px;
+    }
+
+}
